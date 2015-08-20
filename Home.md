@@ -11,4 +11,4 @@ Welcome to the SpriteCity wiki!
 
 #General Guidelines
 ##Things Should Be Slow
-I like to keep movement really slow. For instance KeyMoveSprite moves slow and the fire rate for ShootySprite is long. The idea is that someone learning using SpriteCity will not find it fun encouraging them to change things. Also when they go change something like fire rate they will feel joy in that the change worked but also in that they improved on the funness of the game. 
+I like to keep movement really slow. For instance KeyMoveSprite moves slow and the fire rate for ShootySprite is long. The idea is that someone learning using SpriteCity will not find it fun, encouraging them to change things. Also when they go change something like fire rate they will feel joy in that the change worked but also in that they improved on the funness of the game. 
