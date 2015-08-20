@@ -1,6 +1,6 @@
 Welcome to the SpriteCity wiki!
 
-#[Sprite Guides](Sprites)
+#[Sprite Guides](Sprite Guides)
 * [Key Move Sprite](Sprites#key-move-sprite)
 * [No Stop Sprite](Sprites#no-stop-sprite)
 * [Shooty Sprite](Sprites#shooty-sprite)
