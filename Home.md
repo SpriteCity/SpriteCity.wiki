@@ -1,4 +1,5 @@
-Welcome to the SpriteCity wiki!
+#Welcome to the SpriteCity wiki!
+Sprite City is meant to be the "Hello world!" of computer gaming. It's a template to be implemented in each of the major gaming platforms to make learning these platforms easy and intuitive.
 
 #[Sprite Guides](Sprite Guides)
 * [Key Move Sprite](Sprites#key-move-sprite)
