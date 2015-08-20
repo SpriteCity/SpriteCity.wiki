@@ -34,13 +34,13 @@ Child Repos should be used to recreate Sprite City for different platforms. This
 A basic tutorial (text or video) should be created for each platform fork. Text may be easier to update but videos are more attractive to some new learners. Tutorial should include basic setup or at least point the user in the direction of basic setup of the platform environment (i.e. For Unity3D a link that points to a Unity Setup Guide should be included).
 
 #Child Repos Wanted
-* Unity3d
-* Unreal Engine
-* iOS
-* Android
-* PyGame
-* Processing
-* XNA
+* [x] Unity3d
+* [ ] Unreal Engine
+* [ ] iOS
+* [ ] Android
+* [x] PyGame
+* [ ] Processing
+* [x] XNA
 
 TODO
 
