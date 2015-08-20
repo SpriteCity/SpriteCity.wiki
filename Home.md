@@ -11,9 +11,13 @@ Sprite City is meant to be the "Hello world!" of computer gaming. It's a templat
 * [Background Sprite](Sprites#background-sprite)
 
 #[Sound Guide]()
+* [Background Sound](Sprites#background-sound)
+* [Shoot Sound](Sprites#shoot-sound)
 TODO
 
 #[Input Guide]()
+* [Vertical Input](Sprites#vertical-input)
+* [Horizontal Input](Sprites#horizontal-input)
 TODO
 
 #General Guidelines
