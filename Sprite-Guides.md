@@ -5,6 +5,7 @@ Each sprite should behave and look nearly the same on each platform. Here is a g
 ![Key Move Sprite Image](https://raw.githubusercontent.com/MichaelKatic/SpriteCity/master/sprites/KeyMoveSprite.png)
 ###Sprite Behavior
 movementRate = 10
+
 If [verticalInput](verticalInput) is greater than 0, 
 then add movementRate * verticalInput to the y position
 
