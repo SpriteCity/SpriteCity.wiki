@@ -33,5 +33,17 @@ Child Repos should be used to recreate Sprite City for different platforms. This
 ##Tutorial
 A basic tutorial (text or video) should be created for each platform fork. Text may be easier to update but videos are more attractive to some new learners. Tutorial should include basic setup or at least point the user in the direction of basic setup of the platform environment (i.e. For Unity3D a link that points to a Unity Setup Guide should be included).
 
+#Child Repos Wanted
+* Unity3d
+* Unreal Engine
+* iOS
+* Android
+* PyGame
+* Processing
+* XNA
+
+TODO
+
+
 #History
 Sprite City has been used at summer camps held by Intel and ASU. The template has been used to make hundreds of games, some of which can be [viewed on youtube](https://www.youtube.com/playlist?list=PLFlZGXIvWb1oES0Cef66gLF6CQohWiTEZ).
