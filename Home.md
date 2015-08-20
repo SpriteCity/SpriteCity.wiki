@@ -1,6 +1,6 @@
 Welcome to the SpriteCity wiki!
 
-#Sprites
+#[Sprites](Sprites)
 Each sprite should behave and look nearly the same on each platform. Here is a guide to doing just that.
 
 ##Key Move Sprite
@@ -37,4 +37,3 @@ then add movementRate * horizonatalInput to the x position
 ##Background Sprite
 ###Sprite Image
 ###Sprite Behavior
-
