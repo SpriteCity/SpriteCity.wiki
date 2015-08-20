@@ -41,6 +41,7 @@ A basic tutorial (text or video) should be created for each platform fork. Text 
 * [x] PyGame
 * [ ] Processing
 * [x] XNA
+* [ ] Game Maker
 
 TODO
 
