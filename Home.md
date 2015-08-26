@@ -26,7 +26,7 @@ TODO
 ##Things Should Be Slow
 I like to keep movement really slow. For instance KeyMoveSprite moves slow and the fire rate for ShootySprite is long. The idea is that someone learning using SpriteCity will not find it fun, encouraging them to change things. Also when they go change something like fire rate they will feel joy in that the change worked but also in that they improved on the funness of the game. 
 ##Image Skewing
-For the same reason that we keep the game moving slow sprites should all be small, including the background image. The user should see the background image skewed and poorly enlarged and want to fix it. This should help make them feel more accomplished when the add their own image.
+For the same reason that we keep the game moving slow sprites should all be small, including the background image. The user should see the background image skewed and poorly enlarged and want to fix it. This should help make them feel more accomplished when they add their own image.
 
 #Child Repo Requirements
 Child Repos should be used to recreate Sprite City for different platforms. This repo will act as a meta repo to contain blank issues to core functionality. 
